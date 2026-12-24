@@ -2,6 +2,7 @@ import { Check, X, ArrowRight } from "lucide-react";
 import { AddOnsGrid } from "../components/AddOns";
 import { Button } from "../components/Button";
 import { SwipeDeck } from "../components/SwipeDeck";
+import { PlanCalculator } from "../components/PlanCalculator";
 
 interface PricingProps {
   onNavigate: (page: string) => void;
@@ -267,6 +268,9 @@ export function Pricing({ onNavigate }: PricingProps) {
           </SwipeDeck>
         </div>
       </section>
+
+      {/* Plan calculator: plan and a from-price, worked out by the API. */}
+      <PlanCalculator onNavigate={onNavigate} />
 
       {/* Add-ons: on any plan, priced on top */}
       <section className="py-12 md:py-20 bg-slate-900">

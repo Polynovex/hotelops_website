@@ -27,7 +27,7 @@ const resolveApiBase = () => {
   return 'http://localhost:3000/api';
 };
 
-const API_BASE_URL = resolveApiBase();
+export const API_BASE_URL = resolveApiBase();
 
 interface DemoRequest {
   name: string;
